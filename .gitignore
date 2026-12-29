@@ -1,0 +1,7 @@
+.private/
+build/
+*.pdb
+__pycache__/
+*.exe
+*.zip
+/assets/song.wav
